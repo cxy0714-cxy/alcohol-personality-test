@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>酒精人格图谱｜趣味测试</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <main class="app">
+    <header><a href="#" class="brand">SPIRIT<span>MAP</span></a><small>16 种酒精人格图谱 · FOR FUN ONLY</small></header>
+    <section id="intro" class="screen">
+      <p class="eyebrow">ALCOHOL PERSONA TEST</p>
+      <h1>你的情绪，<em>像哪一杯酒？</em></h1>
+      <p class="lead">26 道关于情绪、社交、边界与直觉的小题，凭第一反应找到你的酒精人格。</p>
+      <button id="start" class="button">开始测试 <b>→</b></button>
+      <p class="notice">仅供娱乐与自我表达；不鼓励饮酒。未成年人请勿饮酒，饮酒后请勿驾驶。</p>
+    </section>
+    <section id="quiz" class="screen hidden">
+      <div class="quiz-meta"><button id="exit" class="plain">退出</button><span id="count"></span></div>
+      <div class="track"><i id="progress"></i></div>
+      <article class="question"><p id="group" class="eyebrow"></p><h2 id="title"></h2><div id="answers"></div><button id="next" class="button" disabled>下一题 <b>→</b></button></article>
+    </section>
+    <section id="result" class="screen hidden">
+      <p class="eyebrow">YOUR SPIRIT PERSONA</p>
+      <div class="result-grid"><img id="photo" alt="酒精人格结果图片" /><div><p id="number" class="eyebrow"></p><h2 id="name"></h2><p id="tag" class="tag"></p><p id="flavor"></p><p id="story" class="story"></p><div id="egg" class="egg hidden">彩蛋结局：<strong>清醒的旁观者</strong>。你不一定更快乐，但你知道自己在做什么。</div><button id="restart" class="button">再测一次 <b>↻</b></button></div></div>
+      <section class="scores"><h3>你的六维情绪切面</h3><div id="bars" class="bar-grid"></div></section>
+      <p class="notice">结果不是心理或健康测评，也不代表饮酒偏好。</p>
+    </section>
+  </main>
+  <script src="assets/app.js"></script>
+</body>
+</html>
